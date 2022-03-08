@@ -1,2 +1,3 @@
 * Link
 Hello [[file:Target.org::Hello Link!][target]]!
+Really ought be [[https://github.com/jasbrg/wiki-test/wiki/Target][this]].
