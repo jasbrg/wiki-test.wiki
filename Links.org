@@ -1,1 +1,2 @@
+* Link
 Hello [[file:Target.org::Hello Link!][target]]!
